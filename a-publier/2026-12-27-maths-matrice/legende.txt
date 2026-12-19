@@ -1,0 +1,3 @@
+📣 On sait que A² = 2A. Combien vaut Aⁿ ? Attention au piège. Glisse pour la réponse.
+
+📚 Un réflexe tiré de l'EDHEC 2007, à connaître pour toutes les puissances de matrices.

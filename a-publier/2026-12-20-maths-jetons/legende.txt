@@ -1,0 +1,3 @@
+📣 3 jetons, une grille 3 × 3 : quelle chance qu'ils soient alignés ? Tente ta réponse avant de glisser.
+
+📚 Un exercice d'Ecricome 2011, à refaire en 5 minutes pour réviser le dénombrement.

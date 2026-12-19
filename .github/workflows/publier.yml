@@ -1,0 +1,36 @@
+name: Publier sur Instagram
+
+# Toutes les 15 minutes entre 11 h et 22 h 45 (heure de Paris en hiver ; une heure plus tard en été).
+# Le programme ne publie que s'il reste un créneau libre (12 h 30, 18 h 30, 20 h 30, heure de Paris).
+on:
+  schedule:
+    - cron: "5,20,35,50 10-21 * * *"
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Essai à blanc : préparer chez Meta sans publier"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-instagram
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Identité git
+        run: |
+          git config user.name "Cardea publication"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Publier
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          ESSAI: ${{ github.event_name == 'workflow_dispatch' && inputs.essai && '--essai' || '' }}
+        run: python3 scripts/publier_github.py $ESSAI
