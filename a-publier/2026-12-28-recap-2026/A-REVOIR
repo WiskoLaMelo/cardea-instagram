@@ -1,0 +1,5 @@
+Mis de côté le 27/12/2026 par la tâche instagram-recap-annee : l'actu 01 n'est plus exacte.
+Image 2.jpg : « Fin de la guerre avec l'Iran […] le détroit d'Ormuz doit rouvrir. »
+Or la trêve issue de l'accord de juin s'est effondrée le 8 juillet, le blocus naval américain a été rétabli à la mi-juillet, et Ormuz reste très perturbé fin décembre 2026 (pas d'accord final).
+Correction proposée, actu 01 : titre « Guerre avec l'Iran : la trêve n'a pas tenu » ; texte « L'accord de juin, négocié par le Pakistan, s'effondre dès juillet : le détroit d'Ormuz reste très perturbé. »
+Après correction de page.html et nouveau rendu des images : supprimer ce fichier, puis lancer envoyer_github.py.

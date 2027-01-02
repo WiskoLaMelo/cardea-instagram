@@ -1,0 +1,3 @@
+📣 Une aire qui s'écrase vers 0, multipliée par n qui part à l'infini. Qui gagne ? Glisse pour la réponse.
+
+📚 Un classique tiré de l'ESCP 2018 : devant une suite d'intégrales, pense à l'intégration par parties. La relation entre deux termes voisins donne la limite presque sans calcul.
